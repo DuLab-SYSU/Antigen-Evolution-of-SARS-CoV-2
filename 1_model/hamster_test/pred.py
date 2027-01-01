@@ -8,8 +8,8 @@ data = pd.read_csv('./data_features.csv')
 
 list(data)
 
-rf = joblib.load('../1_model/model/Random Forest.pkl')
-scaler = joblib.load('../1_model/model/scaler.pkl')
+rf = joblib.load('..//model/Random Forest.pkl')
+scaler = joblib.load('..//model/scaler.pkl')
 
 feature_name = list(rf.feature_names_in_)
 feature_name
