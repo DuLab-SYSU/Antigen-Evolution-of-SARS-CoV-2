@@ -1,7 +1,7 @@
 import pandas as pd
 
 count = 0
-with open('../2_cluster_no_hy_even/sample_time/tem_result/sample_origin_mafft_normal_maffted.fasta') as file:
+with open('../2_cluster/sample_time/tem_result/sample_origin_mafft_normal_maffted.fasta') as file:
     seqs = {}
     tem_seq = tem_name = ''
     for line in file:
