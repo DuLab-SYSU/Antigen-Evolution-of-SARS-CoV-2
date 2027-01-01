@@ -46,7 +46,7 @@ def read_fasta(filename, gisaid_accs):
     return {sid: "".join(parts) for sid, parts in sequences.items()}
 
 
-seqs = read_fasta('D:/spikeprot0723/spikeprot0723.fasta', gisaid_accs)
+seqs = read_fasta('spikeprot0723.fasta', gisaid_accs)
 
 
 def read_fasta(filename):
